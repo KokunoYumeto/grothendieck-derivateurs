@@ -1,5 +1,7 @@
 # Grothendieck, *Les Dérivateurs*: LaTeX transcription and critical companion
 
+**Read online:** Les Dérivateurs ([French](https://kokunoyumeto.github.io/ega-fga-sga/fr/derivateurs/), [English](https://kokunoyumeto.github.io/ega-fga-sga/en/derivateurs/)). On the website each statement and numbered paragraph has its own address, the references are links and the text can be searched; the site is built from this repository.
+
 *Les Dérivateurs* is a manuscript of 1,976 pages that Alexander Grothendieck wrote between October 1990 and the first
 half of 1991. It is devoted to the foundations of homotopy theory: it is centred on the notion of a derivator, several
 chapters study the homotopy theory of the category of small categories and various notions of model category, and the
