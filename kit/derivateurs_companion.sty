@@ -31,8 +31,13 @@
 \AtBeginDocument{\@ifundefined{captionsenglish}{}{%
   \def\dc@langbegin{\begin{otherlanguage*}{english}}\def\dc@langend{\end{otherlanguage*}}}}
 % \begin{dcomment}{kind}{anchor}{title}: the commentators' text, set off from Grothendieck's by a bar and a smaller face
+% (30 Nov 2026) \FrameHeightAdjust = \topskip: when a block runs on from one page to the next, framed re-boxes the part
+% to the page height less \topskip plus \FrameHeightAdjust; with framed's default (6pt) a part could come out up to
+% \topskip - 6pt (5pt here) taller than the page (overfull \vbox 5.19pt and 4.66pt in the build of 15 Nov). The bar has
+% no rule above the text, so the part may take the whole page. The text is unchanged.
 \newenvironment{dcomment}[3]{%
   \par\medskip\dc@langbegin
+  \def\FrameHeightAdjust{\topskip}%
   \renewcommand{\FrameCommand}{{\color{dcbar}\vrule width 2.5pt}\hspace{8pt}}%
   \MakeFramed{\advance\hsize-\width\FrameRestore}%
   \small\noindent{\scshape Commentary \textperiodcentered{} \dckind{#1}}\hfill{\footnotesize[ms.~\dc@anchorpage{#2}]}\par
