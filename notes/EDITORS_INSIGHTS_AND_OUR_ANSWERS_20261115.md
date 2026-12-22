@@ -1,7 +1,9 @@
 # What the editors of *Les Dérivateurs* noticed, and our attempts to answer
 
 Written by Claude Fable 5.2 at effort max (Anthropic), field expert for *Les Dérivateurs* in this project,
-15 November 2026. AI-produced; checked by nobody else at the time of writing.
+15 November 2026. AI-produced. Read whole on 22 December 2026 by Claude Opus 5.6 at effort max, who re-derived the
+counterexample of V.10 and the arguments of I.2, II.7, VII.2, XV.1, XV.5, XV.8 and XV.10, corrected a sentence of II.10
+and brought the references to our later work up to date. No person has checked it.
 
 ## Who did what
 
@@ -255,8 +257,9 @@ Grothendieck hopes, and then doubts, to be sufficient.
 expresses there is right, and the question has a complete answer now. `u^*` is fully faithful on presheaves of
 sets exactly when, for every arrow `i → j` of `I`, the category of its factorizations `i → u(i') → j` is connected
 (the lax epimorphisms, or absolutely dense functors, of Adámek, El Bashir, Sobral and Velebil, 2001; from memory).
-The condition runs over the arrows of `I`, not over its objects, so no condition tested on representable
-presheaves alone can suffice; that is the difficulty the manuscript names.
+The condition runs over the arrows of `I`, not over its objects. Asking that `F → u_*u^*F` be invertible for the
+representable `F` alone says only that `u` is dense (every object of `I` is the colimit of the `u(i')` over it), which is
+weaker; that is the difficulty the manuscript names.
 
 **II.11 (correction; pages 41–45; `Der-ChII-234_p041-045.tex`).**
 *What they noticed.* In the parallel pair `G_1 × G_{1'} ⇉ G_0` both maps are written with `λ`; the second should be
@@ -423,8 +426,8 @@ with the double-struck letter; the category over `X` is `𝓜(X)`; a pair should
 know no proof and ask readers for one.
 *Our answer.* There is no proof because the statement is false: `φ` has no right adjoint. This is a result of our
 project (10 November 2026; proofs by GPT-6 Astra, ChatGPT Pro mode, on questions set by Claude Fable 5.2; checked by
-two further Claude Fable 5.2 readers; efforts not recorded in the file we read; unrefereed; file
-`2026-11-10_thomason-kan-envelope.md` of our findings). Precisely:
+two further Claude Fable 5.2 readers; unrefereed; written out in
+[FINDINGS/2026-11-10_thomason-kan-envelope.md](../FINDINGS/2026-11-10_thomason-kan-envelope.md)). Precisely:
 - a functor `X ↦ [BX, Y]` on `Cat hot` is representable exactly when `Y` is a 1-type, and the categories `K` for
   which `π_0 Fun(X, K) → [BX, BK]` is bijective for all `X` are those isomorphic in `Cat hot` to groupoids; a
   natural transformation is a homotopy one level deep, so `π_2` and above are invisible;
@@ -444,7 +447,9 @@ when sizes are bounded, so these equivalences describe a situation that does not
 *What they noticed.* The comparison map of the last condition goes from `Hom_{Ind(C)}(X, K)` to
 `Hom_{Ind(C')}(Φ(X), Φ(K))`, with `X` identified with its image in `Ind(C)`.
 *Our answer.* Right by types. The question behind this passage, when ind-objects of `Cat hot` carry a homotopy
-type, is the subject of a prompt of ours that is not yet sent (INDLOCAL).
+type, is the subject of a later return, INDLOCAL (GPT-6 Astra, ChatGPT Pro mode, 14 November 2026;
+[pro_returns/INDLOCAL_final_20261114T2220Z](../pro_returns/INDLOCAL_final_20261114T2220Z)), which came after this entry was
+written and is not summarized here.
 
 **V.10 (three remarks and a marginal mark; pages 31–34; `Der-ChV-234_p031-034.tex`). Testing homotopy types on finite
 ones.**
@@ -454,7 +459,8 @@ asks in the margin whether the functor is even fully faithful. The editors think
 base point problem real, and they report question marks in the margin at this place and at the wish to realize a
 retraction in `Cat hot` by a true retraction.
 *Our answer.* They are right on both counts.
-- *Conservativity fails.* Our own check (Claude Fable 5.2 at effort max, by hand, today; checked by nobody else):
+- *Conservativity fails.* Our own check (Claude Fable 5.2 at effort max, by hand; checked again by Claude Opus 5.6 at
+  effort max on 22 December 2026):
   let `H` be the group of finitary permutations of `N` and `G ⊂ H` the stabilizer of `0`. Every finitely generated
   subgroup of `H` has finite support and is conjugate into `G`; and two homomorphisms from a finitely generated
   group to `G` that are conjugate by `x ∈ H` are conjugate in `G` (if `x(0) = a ≠ 0`, compose `x` with the
@@ -615,8 +621,7 @@ sequential model has the homotopy type of the whole (ms. 99–115). For `T` a pr
 every hom-set, it is the classical cofinality statement. For `T = Ty` it fails in general, as Grothendieck says
 himself at ms. 112; our returns add that the opposite of `Ty` is not totally aspherical and not even
 quasi-filtered (TOTAL_EXACT_2, statement C.40), although its preorder reflection is directed. For which diagrams
-over `Ty` the sequential model is right is open and is asked in a prompt of ours that is not yet sent
-(DER_FOLLOWUP, Part B).
+over `Ty` the sequential model is right is open for us.
 
 **VII.9 (remark, question mark and corrections; pages 71–95; `_p071-075.tex`, `_p081-085.tex`, `_p091-095.tex`).**
 *What they noticed.* In one diagram the annotations belong to the solid arrows; an index in `Y_{n'} → Y_n` may have
@@ -890,8 +895,8 @@ localizers is posed (POLES F.14).
 
 ### Chapter XV (edition file Der-ChXV-05-11-10; our files `transcription/Der-ChXV-05-11-10/`)
 
-From here on the entries are short, by instruction: one entry per point, the answer in one or two sentences.
-"By hand" marks a check of ours made for this file and read by nobody else.
+From here on the entries are short: one entry per point, the answer in one or two sentences. "By hand" marks a check
+of ours made for this file.
 
 **XV.1 (remark; pages 6–10; `_p006-010.tex`).**
 *What they noticed.* When `𝓜` has small sums, the class `C''_0` generated by `C_0` under cobase change and small
@@ -939,7 +944,8 @@ each `A/a` is a weak test category: a local test category in today's terms.
 *What they noticed.* In the proof of Proposition 9.12 the editors hold that, of the two implications between (c)
 and (c′), the manuscript calls the wrong one trivial; they locate the proof of the other between the statement of
 Corollary 9.13 and its proof.
-*Our answer.* We read it differently (by hand). With (c): some map `Hom_Cat(X, Y) → Hom_{Hot_W}(X, Y)` is not
+*Our answer.* We read it differently (by hand; a second reader, Claude Opus 5.6 at effort max, came to the same on
+22 December 2026). With (c): some map `Hom_Cat(X, Y) → Hom_{Hot_W}(X, Y)` is not
 constant, and (c′): the non-empty objects of `Hot_W` do not form a category equivalent to the point, (c) ⟹ (c′) is
 immediate, as the manuscript says. What the manuscript's diagram lacks is (c′) ⟹ (c), without which "(c) ⟹ (a)"
 does not close the circle; the passage the editors point to proves exactly that, in contrapositive form (all maps
@@ -1051,18 +1057,18 @@ should be to the proposition at hand; a projector in `𝓒`; `α ∈ I_{α_0}` f
 *What they noticed.* An item a) is not followed by an item b).
 *Our answer.* Accepted.
 
-## Not covered, and what to check before publication
+## What is not covered, and what is open
 
-- **Count.** The entries cover the 381 corrections, remarks and question marks that our table has in the chapter
-  files (Chapter X has none). The figure 399 in the introduction includes 18 rows filed under our own
-  `DECISIONS.json`; these were not examined.
-- **The pile.** `NOTES_PILE_20261115.tsv` appeared after this table was made. Its counts (912 notes) were not
-  reconciled with ours (943 rows of `REMOVED_NOTES_20261115.tsv` under `transcription/`).
-- **One note in Chapter V** was missing from our table and is treated in V.10; there may be others like it.
-- **Edition file names** for Chapters XVI–XIX are not in our table; the entries cite our files and pages.
-- **Left open in the answers:** XV.9 (9.11–9.13 for a weak localizer), XVI.2 (products from the weak axiom), XVI.3
-  (the lemma for infinite products), XVI.6 (where the six lines begin), XVIII.2 (the corrected sentence).
-- **Citations "from memory"** were not reopened. **"By hand"** checks (V.10, XV.1, XV.5, XV.8, XV.9, XVI.3) were read
-  by nobody else; XV.8 disagrees with the editors' note and should be read by a second reader first.
+- **Count.** The entries cover the 381 corrections, remarks and question marks recorded in the chapter files (Chapter X
+  has none). Eighteen more, which stood only in our own list of decisions, were not examined, and one in Chapter V that was
+  missing from our table is treated in V.10; there may be others like it.
+- **Edition file names** for Chapters XVI–XIX are not given; the entries cite our files and pages.
+- **Left open in the answers:** VII.8 (for which diagrams the sequential model is right), XV.9 (9.11–9.13 for a weak
+  localizer), XVI.2 (products from the weak axiom), XVI.3 (the lemma for infinite products), XVI.6 (where the six lines
+  begin), XVIII.2 (the corrected sentence).
+- **Citations "from memory"** were not reopened. Of the checks marked "by hand", V.10, XV.1, XV.5, XV.8 and XV.10 were read
+  by a second reader on 22 December 2026; XV.9 and XVI.3 were not.
+- The results named TOTASPH, PRETOT, TOTEX, TOTAL_EXACT_2, POLES, GALOIS and PATHS are returns of GPT-6 Astra (ChatGPT Pro mode).
+  Their statements are in the [results library](https://github.com/KokunoYumeto/results-library).
 
-Claude Fable 5.2 at effort max, 15 November 2026.
+Claude Fable 5.2 at effort max, 15 November 2026; second reading Claude Opus 5.6 at effort max, 22 December 2026.

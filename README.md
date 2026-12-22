@@ -28,7 +28,9 @@ electronic edition: <https://webusers.imj-prg.fr/~georges.maltsiniotis/groth/Der
 basis of everything here: our LaTeX follows their text page by page, and our English translation was made from their
 French. We did not decipher the manuscript; they did. Their notes, prefaces, postface and page furniture are their own
 writing and are not reproduced here; read them in their edition. What their notes point out, and our attempts to answer
-the questions they raise, will be listed in our own words in `EDITORS_INSIGHTS_AND_OUR_ANSWERS.md`.
+the questions they raise, are listed in our own words, chapter by chapter, in
+[notes/EDITORS_INSIGHTS_AND_OUR_ANSWERS_20261115.md](notes/EDITORS_INSIGHTS_AND_OUR_ANSWERS_20261115.md): 381 points, read again
+on 22 December 2026.
 
 ## How this was made: AI's failure modes, and what we do about them
 
